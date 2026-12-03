@@ -1,11 +1,12 @@
 {
-    "name": "vendo_facil",
-    "short_name": "vendo_facil",
+    "name": "Vendo Fácil",
+    "short_name": "Vendo Fácil",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#B8336A",
     "theme_color": "#9C2F62",
-    "description": "A new Flutter project.",
+    "description": "La libreta digital de la vendedora por catálogo: clientas, pedidos, cobros y ganancias.",
+    "lang": "es",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
